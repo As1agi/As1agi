@@ -1,13 +1,5 @@
 <div align="center">
-
-```text
-    _    ____  _   ___   ____ ___
-   / \  / ___|| | / _ \ / ___/ _ \
-  / _ \ \___ \| || (_) | |  | (_) |
- / ___ \ ___) | | \__, | |__ \__, |
-/_/   \_\____/|_|   /_/ \____|/_/
-```
-
+ 
 ### `BUILDING • BREAKING • UNDERSTANDING`
 
 **Software Engineer** · Cybersecurity · Systems Engineering · Blockchain
